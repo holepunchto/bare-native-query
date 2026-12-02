@@ -1,6 +1,6 @@
 {
   "name": "bare-native-query",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Query the nodes of a bare-native tree by what they show",
   "exports": {
     "./package": "./package.json",
