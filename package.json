@@ -1,0 +1,42 @@
+{
+  "name": "bare-native-query",
+  "version": "0.0.0",
+  "description": "Query the nodes of a bare-native tree by what they show",
+  "exports": {
+    "./package": "./package.json",
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "format": "prettier --write . && lunte --fix",
+    "lint": "prettier --check . && lunte",
+    "test": "bare-native-test test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/holepunchto/bare-native-query.git"
+  },
+  "author": "Holepunch",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/holepunchto/bare-native-query/issues"
+  },
+  "homepage": "https://github.com/holepunchto/bare-native-query#readme",
+  "peerDependencies": {
+    "bare-native": "^0.3.8"
+  },
+  "devDependencies": {
+    "bare-native": "^0.3.8",
+    "bare-native-test": "^0.1.8",
+    "bare-tap": "^1.1.0",
+    "lunte": "^1.8.0",
+    "prettier": "^3.4.2",
+    "prettier-config-holepunch": "^2.0.0"
+  }
+}
