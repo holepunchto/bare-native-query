@@ -29,11 +29,11 @@
   },
   "homepage": "https://github.com/holepunchto/bare-native-query#readme",
   "peerDependencies": {
-    "bare-native": "^0.3.8"
+    "bare-native": "^0.3.8 || ^0.4.0"
   },
   "devDependencies": {
-    "bare-native": "^0.3.8",
-    "bare-native-test": "^0.1.8",
+    "bare-native": "^0.4.0",
+    "bare-native-test": "^0.3.1",
     "bare-tap": "^1.1.0",
     "lunte": "^1.8.0",
     "prettier": "^3.4.2",
